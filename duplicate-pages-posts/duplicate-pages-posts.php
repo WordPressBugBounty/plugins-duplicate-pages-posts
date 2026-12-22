@@ -6,7 +6,7 @@ namespace DuplicatePagesPosts;
 * Plugin Name:       Duplicate Pages, Posts & CPT
 * Plugin URI:        https://wp-ninjas.de/plugins/duplicate-pages-posts/
 * Description:       Duplicate pages, posts and custom post types with all their settings and contents with a single click.
-* Version:           1.3
+* Version:           1.4
 * Requires at least: 4.0
 * Requires PHP:      7.0
 * Author:            WP Ninjas - Jonas Tietgen, Ferry Abt
@@ -155,7 +155,6 @@ function duplicate()
         'comment_status' => $post->comment_status,
         'ping_status'    => $post->ping_status,
         'post_password'  => $post->post_password,
-        'post_name'      => $post->post_name,
         'to_ping'        => $post->to_ping,
         'post_parent'    => $post->post_parent,
         'menu_order'     => $post->menu_order,

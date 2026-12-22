@@ -2,8 +2,8 @@
 Contributors: wpninjasde, jonastietgen, ferryabt
 Tags: clone page, clone post, clone custom posts, clone custom post type, duplicate page, duplicate post, duplicate custom posts, duplicate custom post types
 Requires at least: 4.0
-Tested up to: 6.5
-Stable tag: 1.3
+Tested up to: 7.2
+Stable tag: 1.4
 Requires PHP: 7.0
 License: GPL v3
 License URI: https://www.gnu.org/licenses/gpl-3.0.html
@@ -23,6 +23,9 @@ The plugin does not have any settings, it works right out of the box.
 [Leave a review](https://wordpress.org/support/plugin/duplicate-pages-posts/reviews/?rate=5#new-post), it makes all the difference for us!
 
 == Changelog ==
+
+= 1.4 =
+* Fixed a bug that could change the URL of the original page or post when you updated it while the duplicate was still a draft. New duplicates no longer inherit the original slug.
 
 = 1.3 =
 * Update to PHP 7.0
