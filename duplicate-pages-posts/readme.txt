@@ -3,7 +3,7 @@ Contributors: wpninjasde, jonastietgen, ferryabt
 Tags: clone page, clone post, clone custom posts, clone custom post type, duplicate page, duplicate post, duplicate custom posts, duplicate custom post types
 Requires at least: 4.0
 Tested up to: 7.2
-Stable tag: 1.5
+Stable tag: 1.5.1
 Requires PHP: 7.0
 License: GPL v3
 License URI: https://www.gnu.org/licenses/gpl-3.0.html
@@ -27,6 +27,9 @@ Use the duplicate_pages_posts_excluded_meta_keys filter to extend the list of ex
 [Leave a review](https://wordpress.org/support/plugin/duplicate-pages-posts/reviews/?rate=5#new-post), it makes all the difference for us!
 
 == Changelog ==
+
+= 1.5.1 =
+* Fixed the Duplicate icon extending below the WordPress admin bar.
 
 = 1.5 =
 * Preserve backslashes in block attributes, excerpts and nested custom fields.

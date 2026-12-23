@@ -6,7 +6,7 @@ namespace DuplicatePagesPosts;
 * Plugin Name:       Duplicate Pages, Posts & CPT
 * Plugin URI:        https://wp-ninjas.de/plugins/duplicate-pages-posts/
 * Description:       Duplicate pages, posts and custom post types with all their settings and contents with a single click.
-* Version:           1.5
+* Version:           1.5.1
 * Requires at least: 4.0
 * Requires PHP:      7.0
 * Author:            WP Ninjas - Jonas Tietgen, Ferry Abt
@@ -77,7 +77,7 @@ function admin_bar_link( \WP_Admin_Bar $bar ) {
     $bar->add_node( array(
         'id'    => 'ninja-cloner',
         'title' => sprintf(
-            '<img src="%s" width="21" height="21" alt="" style="vertical-align:middle;margin-right:6px" />%s',
+            '<img src="%s" width="21" height="21" alt="" style="width:21px;height:21px;vertical-align:middle;margin-right:6px" />%s',
             esc_url( plugins_url( 'admin/icon.png', __FILE__ ) ),
             esc_html_x( 'Duplicate', 'admin bar', 'duplicate-pages-posts' )
         ),
